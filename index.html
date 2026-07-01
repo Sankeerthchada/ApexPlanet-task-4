@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Website</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>My Portfolio</h1>
+
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#todo">To-Do</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<h2>Frontend Developer</h2>
+
+<p>
+Creating responsive websites using HTML,
+CSS and JavaScript.
+</p>
+
+<button onclick="welcomeMessage()">
+Explore
+</button>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am a Computer Science student passionate
+about Web Development and Java Programming.
+</p>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-grid">
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Responsive personal portfolio.</p>
+</div>
+
+<div class="card">
+<h3>To-Do App</h3>
+<p>Task manager using localStorage.</p>
+</div>
+
+<div class="card">
+<h3>Product Listing</h3>
+<p>Filtering and sorting products.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Todo App -->
+
+<section id="todo">
+
+<h2>To-Do List</h2>
+
+<div class="todo-box">
+
+<input type="text"
+id="taskInput"
+placeholder="Enter Task">
+
+<button onclick="addTask()">
+Add Task
+</button>
+
+<ul id="taskList"></ul>
+
+</div>
+
+</section>
+
+<!-- Product Section -->
+
+<section id="products">
+
+<h2>Products</h2>
+
+<select id="filterCategory">
+
+<option value="all">All</option>
+<option value="Laptop">Laptop</option>
+<option value="Phone">Phone</option>
+
+</select>
+
+<select id="sortPrice">
+
+<option value="default">Sort Price</option>
+<option value="low">Low to High</option>
+<option value="high">High to Low</option>
+
+</select>
+
+<button onclick="displayProducts()">
+Apply
+</button>
+
+<div id="productContainer"></div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form id="contactForm">
+
+<input type="text"
+id="name"
+placeholder="Your Name">
+
+<input type="email"
+id="email"
+placeholder="Your Email">
+
+<textarea id="message"
+placeholder="Message"></textarea>
+
+<button type="submit">
+Send
+</button>
+
+<p id="formMessage"></p>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Portfolio Website
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
